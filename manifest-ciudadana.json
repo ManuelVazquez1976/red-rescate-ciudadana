@@ -1,0 +1,38 @@
+{
+  "name": "Red de Rescate - Ciudadano",
+  "short_name": "RescateCiudadano",
+  "description": "App para participación ciudadana en la conservación del Ciervo de los Pantanos",
+  "theme_color": "#1a472a",
+  "background_color": "#2d5a27",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["education", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Reportar Avistaje",
+      "short_name": "Avistaje",
+      "description": "Reportar avistaje rápido",
+      "url": "/#avistaje"
+    },
+    {
+      "name": "Reportar Emergencia",
+      "short_name": "Emergencia",
+      "description": "Reportar emergencia urgente",
+      "url": "/#emergencia"
+    }
+  ]
+}

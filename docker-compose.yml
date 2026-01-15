@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  sistema-principal:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./datos:/app/datos
+    environment:
+      - ENVIRONMENT=production
+  
+  app-ciudadana:
+    build: .
+    ports:
+      - "9000:9000"
+    volumes:
+      - ./datos_ciudadana:/app/datos_ciudadana
+    command: python app-ciudadana.py
+    depends_on:
+      - sistema-principal
